@@ -1,5 +1,22 @@
 [
   {
+    "listing": "/news/index.html",
+    "items": [
+      "/news/2026-11-01-AshishADNI/index.html",
+      "/news/2026-10-25/index.html",
+      "/news/2026-10-01-DSTpaper/index.html",
+      "/news/2026-07-02-mahmoudpub/index.html",
+      "/news/2026-06-24-OHBM/index.html",
+      "/news/2026-05-16-ERD/index.html",
+      "/news/2026-05-02-sobp/index.html",
+      "/news/2026-04-10-cindygoldwater/index.html",
+      "/news/2026-03-23-kamipublished/index.html",
+      "/news/2026-03-05-mahmoudpub/index.html",
+      "/news/2025-10-01-artemisgrant/index.html",
+      "/news/2025-08-10-kamipub/index.html"
+    ]
+  },
+  {
     "listing": "/people/index.html",
     "items": [
       "/people/jessica-turner/index.html",
@@ -21,21 +38,6 @@
     ]
   },
   {
-    "listing": "/news/index.html",
-    "items": [
-      "/news/2026-10-25/index.html",
-      "/news/2026-07-02-mahmoudpub/index.html",
-      "/news/2026-06-24-OHBM/index.html",
-      "/news/2026-05-16-ERD/index.html",
-      "/news/2026-05-02-sobp/index.html",
-      "/news/2026-04-10-cindygoldwater/index.html",
-      "/news/2026-03-23-kamipublished/index.html",
-      "/news/2026-03-05-mahmoudpub/index.html",
-      "/news/2025-10-01-artemisgrant/index.html",
-      "/news/2025-08-10-kamipub/index.html"
-    ]
-  },
-  {
     "listing": "/presentations/index.html",
     "items": [
       "/presentations/2026-08-25-talk-cerebellum/index.html",
@@ -50,6 +52,15 @@
       "/presentations/2026-05-01-pres-sobpkami/index.html",
       "/presentations/2026-05-01-pres-sobpmahmoud/index.html",
       "/presentations/2026-05-01-pres-sobpzach/index.html",
+      "/presentations/2026-12-01-Jensen-Neuromark2/index.html",
+      "/presentations/2026-11-23-Morales-Cerebell/index.html",
+      "/presentations/2026-11-06-Ashish-ADNI/index.html",
+      "/presentations/2026-10-21-GraphAnalysis/index.html",
+      "/presentations/2026-10-09-Ballem-multiscale/index.html",
+      "/presentations/2026-10-01-pub-SANSPANSS/index.html",
+      "/presentations/2027-01-01-pub-Neufeld/index.html",
+      "/presentations/2026-09-08-pub-Privacy/index.html",
+      "/presentations/2026-10-01-pub-CerebStructRashidi/index.html",
       "/presentations/2026-04-18-corticalsigschizotypyenigma/index.html",
       "/presentations/2026-04-01-strucbrainszenigma/index.html",
       "/presentations/2026-03-28-structreatmentressz/index.html",
