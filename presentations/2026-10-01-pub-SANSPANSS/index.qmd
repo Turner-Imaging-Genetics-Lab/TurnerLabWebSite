@@ -1,0 +1,10 @@
+---
+title: "Converting negative symptom dimension scores across SANS and PANSS"
+primary_author: S.O.M. Vijayakumar Kamalakannan
+pres_group: publications
+date: '2026-10-01'
+description: "Kamalakannan S, Lee J, Lella A, Belger A, Bustillo JR, Mathalon DH, Ford JM, Lim KO, Preda A, Potkin SG, Ahmed AO, Strauss GP, Calhoun VD, Turner JA, van Erp TGM"
+page-layout: full
+---
+
+Kamalakannan S, Lee J, Lella A, Belger A, Bustillo JR, Mathalon DH, Ford JM, Lim KO, Preda A, Potkin SG, Ahmed AO, Strauss GP, Calhoun VD, Turner JA, van Erp TGM. Converting negative symptom dimension scores across SANS and PANSS. Schizophr Res. 2026;296:11-8.

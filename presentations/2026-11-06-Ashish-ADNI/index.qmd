@@ -1,0 +1,10 @@
+---
+title: "Evaluating the Accuracy of Remote Questionnaire and Speech Measures in Detecting Cognitive Impairment in the ADNI4 Remote Digital Cohort: Cross-Sectional Study"
+primary_author: Rayan Ashish
+pres_group: publications
+date: '2026-11-06'
+description: "Ashish RM, Turner JA."
+page-layout: full
+---
+
+Ashish RM, Turner JA. Evaluating the Accuracy of Remote Questionnaire and Speech Measures in Detecting Cognitive Impairment in the ADNI4 Remote Digital Cohort: Cross-Sectional Study. JMIR Neurotechnol. 2026;5:e108372.

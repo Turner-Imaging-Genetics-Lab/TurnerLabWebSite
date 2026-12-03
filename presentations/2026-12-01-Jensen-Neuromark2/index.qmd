@@ -1,0 +1,10 @@
+---
+title: "Addressing Inconsistency in Functional Neuroimaging: A Replicable Data-Driven Multi-Scale Functional Atlas for Canonical Brain Networks"
+primary_author: Kyle Jensen
+pres_group: publications
+date: '2026-12-01'
+description: "Jensen KM, Turner JA, Uddin LQ, Calhoun VD, Iraji A."
+page-layout: full
+---
+
+Jensen KM, Turner JA, Uddin LQ, Calhoun VD, Iraji A. Addressing Inconsistency in Functional Neuroimaging: A Replicable Data-Driven Multi-Scale Functional Atlas for Canonical Brain Networks. Hum Brain Mapp. 2026;47(17).

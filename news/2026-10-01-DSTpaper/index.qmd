@@ -1,0 +1,6 @@
+---
+title: "Dynamical system approach in evaluating who gets better in treatment published"
+date: '2026-10-01'
+image: Attractors.jpg
+description: Dr. Becky Neufeld published a DST approach applied to stress and mood repeated measures in individuals in treatment for suicide risk. This is a test of the kinds of analyses we're using on the ARTEMIS data. https://www.sciencedirect.com/science/article/pii/S0165032726014242
+---

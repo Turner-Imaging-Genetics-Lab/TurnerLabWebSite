@@ -40,7 +40,7 @@ image-lazy-loading: true
 
 Presentations, publications, and talks from the lab.
 
-## **Foundational papers for the lab**
+## **Representative papers for the lab**
 
 1.  Pearson, K., Aberizk, K., An, C., Hodges, G., van Erp, T. G. M., Calhoun, V. D., & Turner, J. A. (2025). Effective Connectivity Identifies Divergent Cerebro-Cerebellar Network Organization in Schizophrenia. *Research Square*, rs.3.rs-7792823. <https://doi.org/10.21203/rs.3.rs-7792823/v1>
 

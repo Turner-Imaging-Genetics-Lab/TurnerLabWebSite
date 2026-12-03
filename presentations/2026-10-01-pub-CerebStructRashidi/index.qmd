@@ -1,0 +1,10 @@
+---
+title: "Cerebellar structure is abnormal in schizophrenia and deviates from bipolar disorder"
+primary_author: Mahmoud Rashidi, PhD
+pres_group: publications
+date: '2026-05-27'
+description: "Mahmoud Rashidi, Jayden Morales, Zachary Brodnick, Vince D. Calhoun, Robert Christian Wolf, Bryon A. Mueller, Caroline Demro, Scott R. Sponheim, Jessica A. Turner"
+page-layout: full
+---
+
+Rashidi M, Morales J, Brodnick Z, Calhoun VD, Wolf RC, Mueller BA, Demro C, Sponheim SR, Turner JA. Cerebellar structure is abnormal in schizophrenia and deviates from bipolar disorder. NeuroImage Clinical. 2026;50:104017

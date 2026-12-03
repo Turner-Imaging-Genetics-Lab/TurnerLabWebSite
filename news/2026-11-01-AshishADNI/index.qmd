@@ -1,0 +1,6 @@
+---
+title: "Rayan Ashish publishes his paper analyzing the remote StoryTeller Data in ADNI cohort"
+date: '2026-11-06'
+image: AUCcurves.png
+description: Rayan's paper *Evaluating the Accuracy of Remote Questionnaire and Speech Measures in Detecting Cognitive Impairment in the ADNI4 Remote Digital Cohort:Cross-Sectional Study* is published in JMIR Neurotechnology. [Paperlink](https://neuro.jmir.org/2026/1/e108372)
+---

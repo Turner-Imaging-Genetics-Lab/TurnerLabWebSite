@@ -1,0 +1,10 @@
+---
+title: "Cerebellar gray matter alterations in schizophrenia and bipolar disorder"
+primary_author: Jayden Morales
+pres_group: publications
+date: '2026-11-23'
+description: "Morales J, Rashidi M, Mueller BA, Demro C, Sponheim SR, Turner JA."
+page-layout: full
+---
+
+Morales J, Rashidi M, Mueller BA, Demro C, Sponheim SR, Turner JA. Cerebellar gray matter alterations in schizophrenia and bipolar disorder. Psychiatry Res Neuroimaging. 2026;365:112400.

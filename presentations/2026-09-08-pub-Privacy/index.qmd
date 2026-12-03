@@ -1,0 +1,10 @@
+---
+title: "Privacy-preserving visualization of brain functional connectivity"
+primary_author: Ye Tao
+pres_group: publications
+date: '2026-09-08'
+description: "Tao Y, Sarwate AD, Panta S, Turner J, Plis S, Beason-Held L, Bilgel M, Resnick S, Abrol A, Calhoun VD"
+page-layout: full
+---
+
+Tao Y, Sarwate AD, Panta S, Turner J, Plis S, Beason-Held L, Bilgel M, Resnick S, Abrol A, Calhoun VD. Privacy-preserving visualization of brain functional connectivity. Neuroimage. 2026;340:122175.

@@ -1,0 +1,10 @@
+---
+title: "Mapping the psychosis spectrum – imaging neurosubtypes from multiscale functional network connectivity"
+primary_author: Ram Ballem
+pres_group: publications
+date: '2026-10-09'
+description: "Ballem R, Andrés-Camazón P, Jensen KM, Bajracharya P, Díaz-Caneja CM, Bustillo JR, Turner JA, Fu Z, Tamminga CA, Clementz BA, Keshavan MS, Gershon ES, McDowell JE, Keedy SK, Ivleva EI, Hill SK, Pearlson GD, Chen J, Calhoun VD, Iraji A"
+page-layout: full
+---
+
+Ballem R, Andrés-Camazón P, Jensen KM, Bajracharya P, Díaz-Caneja CM, Bustillo JR, Turner JA, Fu Z, Tamminga CA, Clementz BA, Keshavan MS, Gershon ES, McDowell JE, Keedy SK, Ivleva EI, Hill SK, Pearlson GD, Chen J, Calhoun VD, Iraji A. Mapping the psychosis spectrum – imaging neurosubtypes from multiscale functional network connectivity. Molecular Psychiatry. 2026. doi: 10.1038/s41380-026-03921-9.

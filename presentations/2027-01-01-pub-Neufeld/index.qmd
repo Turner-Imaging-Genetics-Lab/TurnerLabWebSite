@@ -1,0 +1,10 @@
+---
+title: "Who is getting better in treatment? Dynamics in risk processes as a signature of short-term suicide treatment response"
+primary_author: Becky Neufeld
+pres_group: publications
+date: '2026-10-01'
+description: "Neufeld B, Butner JE, Daruwala SE, Turner JA, Fournier JC, Bryan CJ, Baker JC, Bozzay M"
+page-layout: full
+---
+
+Neufeld B, Butner JE, Daruwala SE, Turner JA, Fournier JC, Bryan CJ, Baker JC, Bozzay M. Who is getting better in treatment? Dynamics in risk processes as a signature of short-term suicide treatment response. Journal of Affective Disorders. 2027;416:122571.

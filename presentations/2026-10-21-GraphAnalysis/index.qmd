@@ -1,0 +1,10 @@
+---
+title: "Multimodal Brain Graph Analysis for Uncovering Path-Based Biomarkers in Schizophrenia: Integrating Static and Dynamic Approaches"
+primary_author: Haleh Falakshahi
+pres_group: publications
+date: '2026-10-21'
+description: "Falakshahi H, Rokham H, Mathalon DH, Ford JM, Mueller BA, Preda A, van Erp TGM, Turner JA, Pearlson G, Calhoun VD"
+page-layout: full
+---
+
+Falakshahi H, Rokham H, Mathalon DH, Ford JM, Mueller BA, Preda A, van Erp TGM, Turner JA, Pearlson G, Calhoun VD. Multimodal Brain Graph Analysis for Uncovering Path-Based Biomarkers in Schizophrenia: Integrating Static and Dynamic Approaches. Hum Brain Mapp. 2026;47(15).
